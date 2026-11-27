@@ -1,0 +1,1 @@
+Upload index.html and sw.js to a static HTTPS host. Mission links: index.html?m=0 through index.html?m=11. Test on iPhone before printing QR codes. V7 inventory key retained. Sound is optional synthesized tones. No external assets required.
