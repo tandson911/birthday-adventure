@@ -1,1 +1,1 @@
-Upload index.html and sw.js to a static HTTPS host. Mission links: index.html?m=0 through index.html?m=11. Test on iPhone before printing QR codes. V7 inventory key retained. Sound is optional synthesized tones. No external assets required.
+V16 update: upload index.html and all 16 MP3 files to the repository root. Keep all existing GIF files. No URL changes. Test with ?m=1&v=16. Sound starts on a tap, correct answer, or replay. Sound preferences and progress use existing storage keys. Music is original synthesized instrumental audio encoded as MP3.
